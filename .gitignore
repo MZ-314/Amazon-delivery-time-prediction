@@ -1,0 +1,16 @@
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# Local reference files
+*githublink*.txt
+
+# Python junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
